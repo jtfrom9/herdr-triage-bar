@@ -7,7 +7,6 @@ status color and topped with its space's color. Tabs move only when an agent
 starts on a new prompt or returns a result, and they slide to their new place.
 The sidebar keeps only the spaces list.
 
-
 ## What you see
 
 Left to right: the sidebar, then the work column.

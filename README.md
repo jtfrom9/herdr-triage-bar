@@ -4,7 +4,6 @@ A [Herdr](https://herdr.dev) layout with every tab in one bottom bar, sorted by
 who needs you: blocked, done, working, idle. Tabs move only on a new prompt or a
 result, and slide into place.
 
-
 For the Herdr desktop app (not the Herdr TUI). Built and used on Windows; it
 uses only Herdr's own API, so macOS and Linux should work but are untested.
 
