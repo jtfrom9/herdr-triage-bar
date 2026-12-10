@@ -1,0 +1,10 @@
+{
+  "layout:triage-bar": {
+    "ctrl-tab": "triage-bar.next",
+    "ctrl-shift-tab": "triage-bar.prev",
+    "ctrl-pagedown": "triage-bar.next",
+    "ctrl-pageup": "triage-bar.prev",
+    "alt-]": "triage-bar.next",
+    "alt-[": "triage-bar.prev"
+  }
+}

@@ -1,0 +1,17 @@
+Triage Bar for Herdr
+Copyright (c) 2026 jtfrom9. Licensed under the MIT License (LICENSE).
+
+Parts of this project are adapted from Herdr's shipped "sheet-tabs" mod
+(https://herdr.dev), licensed under the Apache License, Version 2.0
+(LICENSE-APACHE). Those parts remain under the Apache License 2.0:
+
+  - mods/triage-bar/sidebar.js           (copied unchanged)
+  - mods/triage-bar/main.js              (the top strip: label(), the panel and
+                                          sidebar handling, and the window
+                                          buttons; modified)
+  - layouts/triage-bar.json              (derived from Herdr's "main" layout;
+                                          modified)
+
+Changes: the tab row moved to a bottom bar that lists every space's tabs in
+one row ordered by agent status, with fixed-size two-line chips, status
+colors, space-colored outlines, sliding reorders and status-order tab keys.
